@@ -1,5 +1,7 @@
 # Open decisions before publishing
 
+> **Update, Dec 2026.** The site now leads with conventional concrete mixes in which biochar replaces part of the cement. Interlocking pavers are shown as under study. Items below that mention pavers refer to the earlier positioning.
+
 The site is written to say only what is true today. Please confirm or change each item.
 
 ## Facts and wording to confirm
